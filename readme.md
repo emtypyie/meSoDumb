@@ -1,5 +1,7 @@
-# Medikiosk (by Visrodeck)
+# Medikiosk by Visrodeck lol
+TOP 6 TEAMS AND RUNNER UP AT SANDBOX CCU 3rd Edition lol
 
+this shit is AI generated so IGNORE IT AND IT HAS BEEN ABAUNDANT  
 FastAPI server + web dashboard + printable 80 mm slip. Runs entirely on your laptop.
 
 ## Files
